@@ -1,0 +1,5 @@
+{
+  "name": "skate-pet",
+  "owner": { "name": "Bebrois-Sigma" },
+  "plugins": [{ "name": "skate-pet", "source": "./" }]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "skate-pet",
+  "version": "0.2.0",
+  "description": "Пиксельный паучок-лимитоед бесконечно катается на скейте по городской трассе и трюкачит — в панели и на фоне приложения",
+  "author": { "name": "Bebrois-Sigma" },
+  "license": "MIT",
+  "repository": "https://github.com/Bebrois-Sigma/skate-pet"
+}
